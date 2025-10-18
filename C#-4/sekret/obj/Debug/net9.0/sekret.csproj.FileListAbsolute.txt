@@ -1,0 +1,14 @@
+D:\проекты\C#-4\sekret\bin\Debug\net9.0\sekret.exe
+D:\проекты\C#-4\sekret\bin\Debug\net9.0\sekret.deps.json
+D:\проекты\C#-4\sekret\bin\Debug\net9.0\sekret.runtimeconfig.json
+D:\проекты\C#-4\sekret\bin\Debug\net9.0\sekret.dll
+D:\проекты\C#-4\sekret\bin\Debug\net9.0\sekret.pdb
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.GeneratedMSBuildEditorConfig.editorconfig
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.AssemblyInfoInputs.cache
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.AssemblyInfo.cs
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.csproj.CoreCompileInputs.cache
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.dll
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\refint\sekret.dll
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.pdb
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\sekret.genruntimeconfig.cache
+D:\проекты\C#-4\sekret\obj\Debug\net9.0\ref\sekret.dll
